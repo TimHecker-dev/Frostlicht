@@ -76,6 +76,8 @@ All images in `art/` are placeholders generated programmatically by `tools/make_
 
 You can replace any image with your own pixel art, as long as you keep the same filename. For characters and trees, the ground contact point should be at the bottom edge of the image. `player.png` is a sprite strip containing three frames (front, back, and side), each measuring 24 × 32 pixels.
 
+-# ❄️ Frostlicht – Development Roadmap
+
 ## Completed
 - [x] Character
 - [x] Sprinting
@@ -86,34 +88,80 @@ You can replace any image with your own pixel art, as long as you keep the same 
 - [x] Music and Sound Effects
 - [x] Main Menu with Settings
 
-## Ideas for Future Development
-- [ ] Add a Dash Ability for the Player
-- [ ] Implement a Proper Sprint Animation
-- [ ] **Items and Equipment**
-  - [ ] Weapons: Swords, Axes, Spears
-  - [ ] Armor
-  - **Weapon Ideas:**
-    - Dull Blade / Rusty Sword
-    - Iron Sword
-    - Frost Sword
-    - Dull Axe / Rusty Axe
-    - Iron Axe
-    - Frost Axe
-    - Wooden Spear
-    - Iron Spear
-    - Frost Spear
-  - **Armor Ideas:**
+## Ready for Release – v0.2
+The following features are finished but have not been uploaded yet. They will be included in a future release once more content is ready.
+
+- [x] Dash Ability
+- [x] Improved Sprint Animation (including Footprints)
+- [x] **Items and Equipment**
+  - **Weapons:**
+    - Swords: Blunt Blade / Rusty Sword, Iron Sword, Frost Sword
+    - Axes: Blunt Axe / Rusty Axe, Iron Axe, Frost Axe
+    - Spears: Wooden Spear, Iron Spear, Frost Spear
+  - **Armor:**
     - Fur Armor
     - Iron Armor
     - Frost Armor
-- [ ] NPCs (Merchants, etc.)
-- [ ] Passive Wildlife
-- [ ] Expand the Map and Add More Variety
-  - Add a Small Village with 5–6 Houses to serve as a Merchant Area
-- [ ] Day and Night Cycle
-- [ ] Easter Eggs
+
+## In Development
+- [ ] **Expanded and More Diverse Map**
+  - Larger world with more environmental variety
+  - Small Village with 5–6 Houses, including a dedicated Merchant Area
+
+## Ideas for Future Development
+
+### World and Atmosphere
+- [ ] **NPCs**
+  - Merchants, Companions, Quest Givers, and more
+  - Helpful interactions to make the world feel more alive
+- [ ] **Peaceful Wildlife**
+  - Cats, Dogs, Rabbits, Deer, and more
+- [ ] **Time of Day**
+  - Morning, Noon, and Evening
+  - No nighttime to preserve the cozy atmosphere
+- [ ] **Dynamic Weather**
+  - No Snowfall
+  - Light Snowfall
+  - Heavy Snowfall
+  - Possibly Blizzards
 - [ ] Minimap (Maybe?)
-- [ ] Official Ending (Main Objective of the Game)
+
+### Gameplay and Content
+- [ ] **Additional Enemy Types**
+  - More monsters, especially for late-game content
+  - Ideas: Trolls, Gnomes, and more
+- [ ] **Enemy Loot**
+  - Enemies can drop items such as meat
+  - Food can be consumed to restore health
+- [ ] **Food and Healing System**
+  - Additional food sources, such as crops from fields
+  - Food will become an important source of healing
+  - Remove the current campfire-based healing system
+- [ ] **Official Game Ending**
+  - Establish a clear main objective for the player
+  - Expand the game beyond the current boss fight to provide a longer experience
+
+### Audio and Extras
+- [ ] **More Atmospheric Music**
+  - More musical variety and different tracks for different areas and situations
+- [ ] Easter Eggs
+
+### Technical and Quality of Life
+- [ ] **English Translation**
+  - Full English localization
+  - Language can be changed in the game settings
+- [ ] **Full Title Screen**
+  - New Game
+  - Continue / Load Game
+  - Settings
+  - Credits
+  - Quit Game
+- [ ] Mod Support
+
+---
+
+*This roadmap is subject to change as development progresses.*
+
 
 ## License and Credits
 
